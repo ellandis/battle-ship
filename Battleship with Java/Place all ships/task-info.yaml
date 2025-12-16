@@ -1,0 +1,23 @@
+type: edu
+files:
+  - name: src/battleship/Main.java
+    visible: true
+    learner_created: false
+  - name: test/Tests.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/35305#comment
+status: Failed
+feedback:
+  message: "Wrong answer in test #5\n\nWhen the correct coordinates were provided\
+    \ there should be a &quot;Length: &quot; substring in your output, followed by\
+    \ an integer value representing the length of a ship\n\nPlease find below the\
+    \ output of your program during this failed test.\nNote that the &#39;&gt;&#39;\
+    \ character indicates the beginning of the input line.\n\n---\n\n1  2  3  4  5\
+    \  6  7  8  9 10 \nA ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nB ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nC ~ ~ ~ ~ ~ ~\
+    \ ~ ~ ~ ~\nD ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nE ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nF ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\n\
+    G ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nH ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nI ~ ~ ~ ~ ~ ~ ~ ~ ~ ~\nJ ~ ~ ~ ~\
+    \ ~ ~ ~ ~ ~ ~\nEnter the coordinates of the ship\n&gt; G8 G10\nerror\nEnter the\
+    \ coordinates of the ship"
+  time: "Mon, 15 Dec 2025 20:11:48 UTC"
+record: 2
